@@ -16,7 +16,7 @@
 <body>
 <main>
 <h1>Política de privacidad de Vidente</h1>
-<p>Última actualización: 16 de noviembre de 2026.</p>
+<p>Última actualización: 27 de noviembre de 2026.</p>
 
 <p>Vidente es un lector de pantalla para Android pensado para personas ciegas o con baja visión. Esta política explica qué información usa la app, para qué, y qué sale o no sale de tu teléfono.</p>
 
@@ -28,6 +28,7 @@
   <li>Las etiquetas compartidas, que envían a un servidor de Google (Firebase) los nombres puestos a botones sin nombre y el identificador de la app donde están. Se apagan en Ajustes.</li>
   <li>«Posición actual», que consulta el servicio de direcciones de tu teléfono.</li>
   <li>El reconocimiento de voz de Android, cuando tu teléfono no puede hacerlo sin internet.</li>
+  <li>«Enviar diagnóstico», solo cuando tú lo envías para reportar un fallo.</li>
 </ul>
 
 <h2>Servicio de accesibilidad</h2>
@@ -86,7 +87,15 @@
 <p>No se envían imágenes ni el contenido de la pantalla. Las etiquetas se conservan mientras sean útiles para otros usuarios. Si quieres que se borren las ligadas a tu identificador, escríbenos.</p>
 
 <h2>Diagnóstico</h2>
-<p>Para poder investigar fallos, Vidente guarda en tu teléfono un registro técnico de lo que dijo y de lo que decidió callar, con los textos recortados. El registro tiene un tamaño limitado (lo más viejo se borra solo) y se elimina al desinstalar la app o borrar sus datos. Vidente también tiene modos de diagnóstico más detallados que se encienden en Ajustes. Nada de esto se envía a ningún lado: solo sale del teléfono si tú lo copias con el botón «Copiar diagnóstico» y lo pegas donde quieras.</p>
+<p>Para poder investigar fallos, Vidente guarda en tu teléfono un registro técnico de lo que dijo y de lo que decidió callar, con los textos recortados. El registro tiene un tamaño limitado (lo más viejo se borra solo) y se elimina al desinstalar la app o borrar sus datos. Vidente también tiene modos de diagnóstico más detallados que se encienden en Ajustes. Nada de esto se envía solo: sale del teléfono únicamente si tú lo copias con el botón «Copiar diagnóstico» o si lo envías con «Enviar diagnóstico».</p>
+<p>«Enviar diagnóstico» (en Ayuda y comentarios, en el menú rápido, por gesto o por orden de voz) sirve para reportar un fallo. Solo se envía cuando tú pulsas «Enviar». Vidente lo envía a una base de datos Firestore de Google (Firebase) que solo puede leer el desarrollador de Vidente, con:</p>
+<ul>
+  <li>El comentario que escribiste.</li>
+  <li>El modelo del teléfono, la versión de Android, la versión de Vidente y el idioma.</li>
+  <li>Si dejas marcada la casilla de los datos técnicos, el registro de diagnóstico descrito arriba. Ese registro puede contener textos de la pantalla que Vidente dijo o calló, por ejemplo nombres de botones o partes de mensajes.</li>
+  <li>El identificador anónimo de Firebase (un identificador al azar, sin tu nombre, correo ni número), que solo sirve para limitar cuántos envíos se hacen al día.</li>
+</ul>
+<p>Vidente te dice un número de seis cifras para que puedas citar tu reporte. El diagnóstico se usa solo para investigar y arreglar fallos, no se comparte con nadie y se borra cuando ya no hace falta para resolver el fallo. Si no hay internet o el envío falla, Vidente abre tu app de correo con el diagnóstico para que decidas si lo envías.</p>
 
 <h2>Ajustes y copia de seguridad</h2>
 <p>Tus ajustes de Vidente se guardan en el teléfono. Si tienes activada la copia de seguridad de Android, el sistema puede incluir parte de ellos en tu copia de seguridad de Google, como con otras apps; eso incluye tu aceptación del aviso de la inteligencia artificial y el identificador anónimo de las etiquetas compartidas. Al desinstalar Vidente se borran del teléfono.</p>
@@ -106,7 +115,7 @@
 <p>Vidente no está dirigida a menores de 13 años y no recopila a sabiendas datos de niños.</p>
 
 <h2>Tus derechos y borrado de datos</h2>
-<p>Los datos que se quedan en tu teléfono se borran al desinstalar la app o al borrar sus datos desde los ajustes de Android. Vidente no puede borrar lo que Google conserva por un tiempo limitado de los pedidos a la inteligencia artificial, porque no lleva tu nombre ni una cuenta tuya. Si usaste las etiquetas compartidas y quieres que se borren las ligadas a tu identificador anónimo, o tienes cualquier otra solicitud sobre tus datos, escríbenos al correo de abajo.</p>
+<p>Los datos que se quedan en tu teléfono se borran al desinstalar la app o al borrar sus datos desde los ajustes de Android. Vidente no puede borrar lo que Google conserva por un tiempo limitado de los pedidos a la inteligencia artificial, porque no lleva tu nombre ni una cuenta tuya. Si usaste las etiquetas compartidas y quieres que se borren las ligadas a tu identificador anónimo, si quieres que se borre un diagnóstico que enviaste (dinos su número), o tienes cualquier otra solicitud sobre tus datos, escríbenos al correo de abajo.</p>
 
 <h2>Cambios</h2>
 <p>Si esta política cambia, se publicará aquí la nueva versión con su fecha. Si cambia lo que envían las funciones de inteligencia artificial, Vidente vuelve a mostrar el aviso y pide de nuevo tu aceptación.</p>
