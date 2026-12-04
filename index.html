@@ -16,7 +16,7 @@
 <body>
 <main>
 <h1>Política de privacidad de Vidente</h1>
-<p>Última actualización: 3 de diciembre de 2026.</p>
+<p>Última actualización: 4 de diciembre de 2026.</p>
 
 <p>Vidente es un lector de pantalla para Android pensado para personas ciegas o con baja visión. Esta política explica qué información usa la app, para qué, y qué sale o no sale de tu teléfono.</p>
 
@@ -29,6 +29,7 @@
   <li>«Posición actual», que consulta el servicio de direcciones de tu teléfono.</li>
   <li>El reconocimiento de voz de Android, cuando tu teléfono no puede hacerlo sin internet.</li>
   <li>«Enviar diagnóstico», solo cuando tú lo envías para reportar un fallo.</li>
+  <li>El clima, la radio, el diccionario y el almanaque, solo cuando los abres o se los pides por voz (ver «Clima, radio, diccionario y almanaque»).</li>
   <li>La prueba gratis de la suscripción de Google Play, que guarda un código cifrado del teléfono para que no se repita con otra cuenta (ver «Pagos»).</li>
 </ul>
 
@@ -45,7 +46,7 @@
 <p>Vidente usa la cámara solo cuando abres una de sus funciones de visión: leer texto, reconocer billetes, detectar la luz, describir lo que hay delante, buscar un objeto o detectar rostros (cuántos hay y dónde, sin identificar a nadie). El lector de billetes y el detector de luz trabajan siempre dentro del teléfono. Las demás funciones trabajan dentro del teléfono con Google ML Kit cuando no hay internet o no has aceptado el aviso de la inteligencia artificial; si lo aceptaste y hay internet, las fotos se envían a Gemini de Google (ver más abajo). Vidente no guarda fotos ni video.</p>
 
 <h2>Ubicación</h2>
-<p>Vidente pide tu ubicación solo cuando usas la función «Posición actual» y solo mientras la usas (nunca en segundo plano). Para decirte la dirección, Vidente usa el servicio de direcciones (geocodificación) de Android, que puede consultar al proveedor de servicios de ubicación de tu teléfono, normalmente Google. Vidente no guarda tu ubicación ni la envía a sus servidores.</p>
+<p>Vidente pide tu ubicación solo cuando usas «Posición actual», el clima o el almanaque, y solo mientras los usas (nunca en segundo plano). Para decirte la dirección, Vidente usa el servicio de direcciones (geocodificación) de Android, que puede consultar al proveedor de servicios de ubicación de tu teléfono, normalmente Google. Para el clima envía a Open-Meteo una ubicación aproximada (redondeada a cerca de un kilómetro); el almanaque calcula la salida y la puesta del sol dentro del teléfono y no envía la ubicación. Vidente no guarda tu ubicación ni la envía a sus servidores.</p>
 
 <h2>Llamadas telefónicas</h2>
 <p>Si das el permiso de llamadas, Vidente puede contestar una llamada entrante cuando haces el gesto o la acción que elegiste para eso, y hacer una llamada cuando se lo pides por voz. Vidente no lee ni guarda tu registro de llamadas.</p>
@@ -97,6 +98,15 @@
   <li>El identificador anónimo de Firebase (un identificador al azar, sin tu nombre, correo ni número), que solo sirve para limitar cuántos envíos se hacen al día.</li>
 </ul>
 <p>Vidente te dice un número de seis cifras para que puedas citar tu reporte. El diagnóstico se usa solo para investigar y arreglar fallos, no se comparte con nadie y se borra cuando ya no hace falta para resolver el fallo. Si no hay internet o el envío falla, Vidente abre tu app de correo con el diagnóstico para que decidas si lo envías.</p>
+
+<h2>Clima, radio, diccionario y almanaque</h2>
+<p>Estas funciones consultan servicios públicos y gratuitos por internet solo cuando las abres o se las pides por voz. Ninguno recibe tu nombre ni una cuenta tuya; como cualquier sitio web, ven la dirección IP de la conexión. Vidente no guarda fuera del teléfono lo que consultas.</p>
+<ul>
+  <li>Clima: la ubicación aproximada se envía a <a href="https://open-meteo.com/">Open-Meteo</a> para obtener el pronóstico.</li>
+  <li>Radio: el país o el nombre que buscas se envían a <a href="https://www.radio-browser.info/">Radio Browser</a>, y la emisora que eliges se escucha directo desde su servidor. Tus emisoras favoritas se guardan en el teléfono. «Mi música» usa el permiso de audio para reproducir la música guardada en el teléfono, sin enviarla a ningún lado.</li>
+  <li>Diccionario: la palabra que consultas se envía a Wikcionario (Wikimedia). Si tienes la suscripción y aceptaste el aviso de la inteligencia artificial, la palabra y sus definiciones se envían también a Gemini para que la explique. El diccionario de pronunciación se guarda solo en el teléfono.</li>
+  <li>Almanaque: la fecha y el idioma se envían a Wikipedia (Wikimedia) para las celebraciones y «Un día como hoy», y el país y el año a <a href="https://date.nager.at/">Nager.Date</a> para los días festivos. La luna, el sol y las estaciones se calculan en el teléfono.</li>
+</ul>
 
 <h2>Ajustes y copia de seguridad</h2>
 <p>Tus ajustes de Vidente se guardan en el teléfono. Si tienes activada la copia de seguridad de Android, el sistema puede incluir parte de ellos en tu copia de seguridad de Google, como con otras apps; eso incluye tu aceptación del aviso de la inteligencia artificial y el identificador anónimo de las etiquetas compartidas. Al desinstalar Vidente se borran del teléfono.</p>
